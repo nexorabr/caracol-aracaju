@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Caracol Chocolates, Aracaju</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rowdies:wght@400;700&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--cacau:#2b1710;--cacau2:#3d2217;--turq:#6cc4b4;--turq-esc:#1f6b5e;--rosa:#f3c3cf;--creme:#fcf2e6;--verm:#c42a28;--m:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:'Nunito Sans',sans-serif;background:var(--creme);color:var(--cacau);line-height:1.55;font-size:17px}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:'Rowdies',sans-serif;font-weight:700;line-height:1.05;letter-spacing:-.01em}
+.w{padding:0 var(--m);max-width:1180px;margin:0 auto}
+.rot{font-weight:800;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.btn{display:inline-block;padding:15px 24px;border-radius:6px;font-weight:800;text-decoration:none;font-size:16px;text-align:center}
+.btn.v{background:var(--verm);color:#fff}.btn.t{background:var(--turq);color:var(--cacau)}
+.btn.o{border:2px solid currentColor}
+nav{position:sticky;top:0;z-index:20;background:var(--cacau);color:var(--creme);display:flex;justify-content:space-between;align-items:center;padding:12px var(--m)}
+nav b{font-family:'Rowdies';font-size:19px;color:var(--rosa)}
+nav .btn{padding:9px 16px;font-size:14px}
+/* topo */
+.topo{background:var(--cacau);color:var(--creme)}
+.topo .foto{aspect-ratio:1/1;overflow:hidden;position:relative}
+.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .tx{padding:34px var(--m) 46px}
+.topo .rot{color:var(--turq)}
+.topo h1{font-size:clamp(44px,12.5vw,84px);margin:12px 0 16px;color:var(--rosa)}
+.topo h1 span{color:var(--creme)}
+.topo p{max-width:30em;margin-bottom:26px;font-size:18px}
+.bt{display:flex;flex-direction:column;gap:14px;align-items:stretch}
+.faixa{background:var(--turq);color:var(--cacau);padding:22px var(--m);display:flex;flex-wrap:wrap;gap:6px 26px;justify-content:center;align-items:baseline;text-align:center}
+.faixa b{font-family:'Rowdies';font-size:38px}
+.faixa span{font-weight:800}
+/* vitrine */
+.vit{padding:70px 0 30px}
+.vit>.w>h2{font-size:clamp(34px,9vw,58px);margin:10px 0 12px}
+.vit>.w>p{margin-bottom:34px;max-width:32em}
+.it{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin-bottom:40px;border-radius:0}
+.it .pic{aspect-ratio:4/3.4;overflow:hidden}
+.it .pic img{width:100%;height:100%;object-fit:cover}
+.it .c{padding:24px 22px 28px}
+.it h3{font-size:32px;margin-bottom:8px}
+.it p{margin-bottom:18px}
+.it.a .c{background:var(--rosa)}.it.b .c{background:var(--turq)}.it.c3 .c{background:var(--cacau);color:var(--creme)}.it.c3 h3{color:var(--rosa)}
+.it.d .c{background:#ffe3a8}.it.e .c{background:var(--rosa)}
+.it .btn{background:var(--cacau);color:var(--creme)}.it.c3 .btn{background:var(--turq);color:var(--cacau)}
+/* frase */
+.frase{background:var(--cacau);color:var(--creme);padding:80px var(--m);text-align:center}
+.frase p{font-family:'Rowdies';font-size:clamp(30px,8vw,56px);line-height:1.12;max-width:16em;margin:0 auto;color:var(--creme)}
+.frase .rot{color:var(--turq);display:block;margin-bottom:18px}
+/* loja */
+.loja{padding:70px 0 20px}
+.loja .pic{aspect-ratio:4/3.6;overflow:hidden;margin-bottom:26px}
+.loja .pic img{width:100%;height:100%;object-fit:cover}
+.loja h2{font-size:clamp(34px,9vw,54px);margin:10px 0 16px}
+.loja p{margin-bottom:14px}
+.loja ul{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
+.loja li{background:#fff;border-left:8px solid var(--turq);padding:14px 16px;font-weight:600}
+/* galeria */
+.gal{padding:60px 0 70px}
+.gal h2{font-size:clamp(32px,8.5vw,50px);margin:10px 0 24px}
+.gg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gg img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1.1}
+.gg .l{grid-column:1/-1}.gg .l img{aspect-ratio:16/10}
+/* depoimentos */
+.dep{background:var(--turq);padding:70px 0}
+.dep h2{font-size:clamp(32px,8.5vw,50px);margin:10px 0 28px}
+.dep blockquote{background:var(--creme);padding:26px 22px;margin-bottom:18px;border-radius:4px;position:relative}
+.dep blockquote p{margin-bottom:10px;font-size:16.5px}
+.dep cite{font-style:normal;font-weight:800;color:var(--turq-esc);display:block;margin-top:14px}
+.dep .est{color:var(--verm);letter-spacing:3px;font-size:18px}
+/* pedido */
+.ped{padding:70px 0}
+.ped h2{font-size:clamp(32px,8.5vw,50px);margin:10px 0 12px}
+.ped form{background:var(--cacau);color:var(--creme);padding:26px 22px;margin-top:24px}
+.ped fieldset{border:0;padding:0;margin-bottom:18px}
+.ped legend{font-family:'Rowdies';font-size:22px;color:var(--rosa);margin-bottom:12px}
+.ped fieldset label{display:block;padding:13px 14px;border:2px solid #5a382a;margin-bottom:9px;border-radius:4px;font-weight:600;cursor:pointer}
+.ped fieldset label input{margin-right:10px;accent-color:var(--turq);width:18px;height:18px;vertical-align:-3px}
+.ped label:has(input[type=checkbox]:checked){background:var(--turq);border-color:var(--turq);color:var(--cacau)}
+.ped label:has(:focus-visible){outline:3px solid var(--rosa);outline-offset:2px}
+.ped form>label{display:block;font-weight:800;margin-bottom:8px}
+.ped input[type=text]{width:100%;padding:14px;border:0;border-radius:4px;font:inherit;background:var(--creme);color:var(--cacau)}
+.ped [data-msg]{margin:18px 0;padding:14px;background:#3d2217;border-radius:4px;font-size:15px;color:var(--rosa)}
+.ped [data-envia]{display:block;background:var(--verm);color:#fff}
+/* duvidas */
+.duv{background:var(--rosa);padding:70px 0}
+.duv h2{font-size:clamp(32px,8.5vw,50px);margin:10px 0 24px}
+details{background:var(--creme);margin-bottom:10px;border-radius:4px}
+summary{padding:18px 20px;font-weight:800;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";font-family:'Rowdies';font-size:24px;line-height:1}
+details[open] summary::after{content:"–"}
+summary::-webkit-details-marker{display:none}
+details p{padding:0 20px 18px}
+/* horario */
+.hor{padding:70px 0 60px}
+.hor h2{font-size:clamp(32px,8.5vw,50px);margin:10px 0 20px}
+.hor table{width:100%;border-collapse:collapse;margin-bottom:24px}
+.hor td{padding:13px 4px;border-bottom:2px solid #e8d6c0;font-weight:600}
+.hor td:last-child{text-align:right}
+.hor .end{margin-bottom:22px;font-size:18px}
+footer{background:var(--cacau);color:var(--creme);padding:40px var(--m) 110px;text-align:center}
+footer b{font-family:'Rowdies';font-size:28px;color:var(--rosa);display:block;margin-bottom:6px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:30;background:var(--verm);color:#fff;transform:translateY(170%);transition:transform .35s cubic-bezier(.23,1,.32,1)}
+.fixo.on{transform:none}
+@media(min-width:860px){
+ body{font-size:18px}
+ .topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:calc(100vh - 62px);max-height:820px}
+ .topo .foto{aspect-ratio:auto;order:2;height:100%}
+ .topo .tx{display:flex;flex-direction:column;justify-content:center;padding:40px 6vw}
+ .bt{flex-direction:row}
+ .it{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .it:nth-of-type(even) .pic{order:2}
+ .it .pic{aspect-ratio:auto;min-height:440px}
+ .it .c{display:flex;flex-direction:column;justify-content:center;padding:40px 50px}
+ .loja .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:50px;align-items:center}
+ .loja .pic{margin:0;aspect-ratio:4/4.2}
+ .gg{grid-template-columns:repeat(4,minmax(0,1fr))}.gg .l{grid-column:span 2}
+ .dep .gd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.dep blockquote{margin:0}
+ .fixo{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<nav><b>Caracol</b><a class="btn t" data-btn data-botao-topo href="https://wa.me/5579999254927?text=Oi%2C%20Caracol%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir</a></nav>
+
+<header class="topo">
+ <div class="foto"><img src="img/choc.jpg" alt="Xícara Caracol com chocolate quente" width="1200" height="1200" fetchpriority="high"></div>
+ <div class="tx">
+  <p class="rot" data-abre="0">Caracol Chocolates · Aracaju</p>
+  <h1 data-abre="1">Chocolate quente <span>que pede mais uma tarde.</span></h1>
+  <p data-abre="2">Chocolate quente, sobremesa no copo, brownies e croissant para dividir com a amiga ou com a família toda. Escolha o que vai hoje e peça pelo WhatsApp.</p>
+  <div class="bt" data-cta-topo>
+   <a class="btn v" data-btn data-abre="3" href="#pedido">Monte o seu pedido</a>
+   <a class="btn o" data-btn data-abre="4" href="#cardapio">Ver o que tem</a>
+  </div>
+ </div>
+</header>
+<div class="faixa"><b>4,5</b><span>nota no Google</span><span>133 avaliações</span></div>
+
+<section class="vit" id="cardapio"><div class="w">
+ <p class="rot" style="color:var(--verm)">Para pedir</p>
+ <h2>Cinco jeitos de adoçar a tarde</h2>
+ <p>Toque em pedir e a mensagem já vai pronta para o WhatsApp da casa. Os valores, a gente passa na conversa.</p>
+</div>
+ <article class="it a" data-entra="foto"><div class="pic"><img src="img/sanduiche-det.jpg" alt="Sanduíche com banana e calda" width="1200" height="1000" loading="lazy"></div>
+  <div class="c"><h3>Sanduíche de banana</h3><p>Pão macio, banana em rodelas e calda por cima. Para quem quer um lanche doce de verdade.</p><a class="btn" data-btn href="https://wa.me/5579999254927?text=Oi%2C%20Caracol%21%20Vim%20pelo%20site%20e%20quero%20o%20sandu%C3%ADche%20de%20banana.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+ <article class="it b" data-entra="foto"><div class="pic"><img src="img/choc-det.jpg" alt="Chocolate quente na xícara Caracol" width="1200" height="1000" loading="lazy"></div>
+  <div class="c"><h3>Chocolate quente</h3><p>A xícara da casa, cheia. É o pedido de quem vem bater papo e não quer pressa.</p><a class="btn" data-btn href="https://wa.me/5579999254927?text=Oi%2C%20Caracol%21%20Vim%20pelo%20site%20e%20quero%20o%20chocolate%20quente.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+ <article class="it c3" data-entra="foto"><div class="pic"><img src="img/copo-det.jpg" alt="Sobremesa no copo com chantilly e flores" width="1000" height="1000" loading="lazy"></div>
+  <div class="c"><h3>Sobremesa no copo</h3><p>Camadas de creme e chantilly com uma flor por cima. Bonita de tirar foto, boa de comer devagar.</p><a class="btn" data-btn href="https://wa.me/5579999254927?text=Oi%2C%20Caracol%21%20Vim%20pelo%20site%20e%20quero%20a%20sobremesa%20no%20copo.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir esta</a></div></article>
+ <article class="it d" data-entra="foto"><div class="pic"><img src="img/brownie-det.jpg" alt="Brownies com calda de chocolate" width="1200" height="1000" loading="lazy"></div>
+  <div class="c"><h3>Brownies</h3><p>Brownie de chocolate com calda no prato. Pede um para a mesa e vê quanto tempo dura.</p><a class="btn" data-btn href="https://wa.me/5579999254927?text=Oi%2C%20Caracol%21%20Vim%20pelo%20site%20e%20quero%20os%20brownies.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+ <article class="it e" data-entra="foto"><div class="pic"><img src="img/croissant-det.jpg" alt="Croissant no prato" width="1200" height="1200" loading="lazy"></div>
+  <div class="c"><h3>Croissant</h3><p>Folhado, dourado e recheado. Para quando a vontade é de salgado antes do doce.</p><a class="btn" data-btn href="https://wa.me/5579999254927?text=Oi%2C%20Caracol%21%20Vim%20pelo%20site%20e%20quero%20o%20croissant.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+</section>
+
+<section class="frase"><span class="rot">Caracol Chocolates</span><p data-palavras>Mesa posta, xícara cheia e todo mundo cabe: dos adultos às crianças.</p></section>
+
+<section class="loja"><div class="w">
+ <div class="pic" data-entra="foto"><img src="img/loja.jpg" alt="Salão da Caracol com mesas e balcão" width="1200" height="1100" loading="lazy"></div>
+ <div>
+  <p class="rot" style="color:var(--turq-esc)">A casa</p>
+  <h2>Para a conversa render</h2>
+  <p>Quem já foi fala do ambiente aconchegante, do atendimento atencioso e da área kids, que deixa os pais sentarem em paz.</p>
+  <p>Fica no bairro 13 de Julho, em Aracaju. Passa por lá de segunda a sábado, a tarde toda.</p>
+  <ul><li>Área kids para as crianças brincarem</li><li>R. Cap. Benedito Teófilo Otoní, 299</li><li>Segunda a sábado, das 13h às 20h</li></ul>
+ </div>
+</div></section>
+
+<section class="gal"><div class="w">
+ <p class="rot" style="color:var(--verm)">Da mesa</p><h2>O que sai da cozinha</h2>
+ <div class="gg">
+  <div class="l"><img src="img/brownie.jpg" alt="Brownies no prato" width="1200" height="800" loading="lazy"></div>
+  <div><img src="img/copo.jpg" alt="Sobremesa no copo" width="800" height="900" loading="lazy"></div>
+  <div><img src="img/croissant.jpg" alt="Croissant com farofa colorida" width="1200" height="800" loading="lazy"></div>
+  <div><img src="img/xicara.jpg" alt="Xícara pequena de chocolate" width="800" height="1000" loading="lazy"></div>
+  <div><img src="img/choc.jpg" alt="Chocolate quente" width="900" height="1000" loading="lazy"></div>
+  <div class="l"><img src="img/sanduiche-det.jpg" alt="Sanduíche de banana" width="1200" height="1000" loading="lazy"></div>
+ </div>
+</div></section>
+
+<section class="dep"><div class="w">
+ <p class="rot">Quem deu 5 estrelas</p><h2>Quem foi, voltou falando</h2>
+ <div class="gd">
+ <blockquote><span class="est">★★★★★</span><br><p>Fui em uma tarde para conhecer e por o papo em dia com uma amiga.<br>O lugar, belíssimo, lindo mesmo, bem "instagramável", brinquedoteca que todo adulto também queria poder brincar.<br>Café e comida de qualidade, preço justo, considerando a ótima procedência.<br>Atendimento extremamente atencioso e simpático.<br>Pagamento direto no caixa, o que eu particularmente adoro.<br>Enfim, lugar 10/10 para ir fofocar, levar as crianças e fazer um charme no Instagram. Com certeza voltaria.<br>Até a próxima!</p><cite>Luíza R., no Google</cite></blockquote>
+ <blockquote><span class="est">★★★★★</span><br><p>Excelente! Uma das melhores docerias que já fui. Waffles muito bons, chocolate delicioso e ótimo atendimento. O ambiente é bem legal e interessante. Acolhedor. Tem área kids bem legal.</p><cite>Danilo C., no Google</cite></blockquote>
+ <blockquote><span class="est">★★★★★</span><br><p>Lugar espetacular! Um ambiente super aconchegante pra tomar aquele chocolate quente delicioso com a amiga, mas é uma incrível opção pra ir com a família, pois tem uma área kids maravilhosa!<br>Eu amei o chocolate quente e o bolo bem chocolatudo, tem o preço bom!<br>Atendimento muito bom também!<br>Recomendo super!</p><cite>Monike L., no Google</cite></blockquote>
+ </div>
+</div></section>
+
+<section class="ped" id="pedido"><div class="w">
+ <p class="rot" style="color:var(--verm)">Pedido</p><h2>Monte o seu pedido</h2>
+ <p>Marque o que você quer. A gente escreve a mensagem e você só envia.</p>
+ <form data-pedido="5579999254927" data-oi="Oi, Caracol! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Quais os valores e como faço?">
+  <fieldset><legend>O que vai hoje?</legend>
+   <label><input type="checkbox" value="sanduíche de banana">Sanduíche de banana</label>
+   <label><input type="checkbox" value="chocolate quente" checked>Chocolate quente</label>
+   <label><input type="checkbox" value="sobremesa no copo">Sobremesa no copo</label>
+   <label><input type="checkbox" value="brownies">Brownies</label>
+   <label><input type="checkbox" value="croissant">Croissant</label>
+  </fieldset>
+  <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Caracol! Vim pelo site e quero fazer um pedido.</p>
+  <a data-btn data-envia class="btn" href="https://wa.me/5579999254927" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</div></section>
+
+<section class="duv"><div class="w">
+ <p class="rot" style="color:var(--turq-esc)">Dúvidas</p><h2>Antes de pedir</h2>
+ <details><summary>Como faço o pedido?</summary><p>Marque os itens no "Monte o seu pedido" e envie a mensagem pelo WhatsApp. A casa responde por lá.</p></details>
+ <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa do WhatsApp.</p></details>
+ <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+ <details><summary>Qual o horário?</summary><p>De segunda a sábado, das 13h às 20h. Domingo a casa fica fechada.</p></details>
+ <details><summary>Dá para ir aí com criança?</summary><p>Dá. A casa tem área kids, e muita gente que já foi comenta isso nas avaliações.</p></details>
+ <details><summary>Onde fica?</summary><p>R. Cap. Benedito Teófilo Otoní, 299, bairro 13 de Julho, Aracaju.</p></details>
+</div></section>
+
+<section class="hor"><div class="w">
+ <p class="rot" style="color:var(--verm)">Venha</p><h2>Horário e endereço</h2>
+ <table>
+  <tr><td>Segunda a sábado</td><td>13h às 20h</td></tr><tr><td>Domingo</td><td>Fechado</td></tr>
+ </table>
+ <p class="end">R. Cap. Benedito Teófilo Otoní, 299<br>13 de Julho, Aracaju - SE</p>
+ <a class="btn v" data-btn href="https://wa.me/5579999254927?text=Oi%2C%20Caracol%21%20Vim%20pelo%20site%20e%20queria%20uma%20informa%C3%A7%C3%A3o." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+</div></section>
+<footer><b>Caracol</b>Chocolates · Aracaju · @caracol.aracaju</footer>
+<a class="btn fixo" id="fixo" data-btn href="https://wa.me/5579999254927?text=Oi%2C%20Caracol%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>(function(){var f=document.getElementById('fixo');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})()</script>
+<script src="kit.js" defer></script>
+</body></html>
